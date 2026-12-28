@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dragon 977</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <span
+        >Super Cuan Hanya DI DRAGON 977 &nbsp;|&nbsp; 🕒 Layanan pelanggan 24
+        jam</span
+      >
+    </div>
+
+    <header class="header">
+      <div class="container header-in">
+        <a href="#" class="logo">DRAGON<span> 977</span></a>
+        <form class="search" id="searchForm">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Cari Game Favoritmu..." />
+          <button type="submit">Cari</button>
+        </form>
+        <div class="actions">
+          <button class="btn ghost" data-open="login">Masuk</button>
+          <button class="btn gold" data-open="register">Daftar</button>
+          <button class="cart-btn" id="cartBtn" aria-label="Keranjang">
+            🛒<b id="cartCount">0</b>
+          </button>
+        </div>
+      </div>
+      <nav class="nav">
+        <div class="container nav-in" id="navCats"></div>
+      </nav>
+    </header>
+
+    <div class="marquee">
+      <p>
+        📢 WHEELS OF CUAN 500.000 &nbsp;•&nbsp; Pembayaran via QRIS, DANA, OVO,
+        GoPay &nbsp;•&nbsp; PEDE AJA GAS, BONUS 5% &nbsp;•&nbsp; Promo Akhir
+        Tahun: diskon hingga 2% ALL GAMES
+      </p>
+    </div>
+
+    <main class="container layout">
+      <section class="main-col">
+        <div class="slider" id="slider">
+          <div class="slides" id="slides">
+            <div
+              class="slide s1"
+              style="
+                position: relative;
+                padding: 0 !important;
+                overflow: hidden;
+              ">
+              <img
+                src="https://dsuown9evwz4y.cloudfront.net/Images/banners/home/DesktopID-3044-20261026193827.png"
+                style="
+                  position: absolute !important;
+                  top: 0 !important;
+                  left: 0 !important;
+                  width: 100% !important;
+                  height: 100% !important;
+                  max-width: none !important;
+                  object-fit: cover !important;
+                  display: block !important;
+                "
+                alt="Banner Slider" />
+            </div>
+
+            <div
+              class="slide s2"
+              style="
+                position: relative;
+                padding: 0 !important;
+                overflow: hidden;
+              ">
+              <img
+                src="https://christinhussong.de/slot88.jpg"
+                style="
+                  position: absolute !important;
+                  top: 0 !important;
+                  left: 0 !important;
+                  width: 100% !important;
+                  height: 100% !important;
+                  max-width: none !important;
+                  object-fit: cover !important;
+                  display: block !important;
+                "
+                alt="Banner Slider" />
+            </div>
+
+            <div
+              class="slide s3"
+              style="
+                position: relative;
+                padding: 0 !important;
+                overflow: hidden;
+              ">
+              <img
+                src="https://www.yourcushion.es/slot88.jpg"
+                style="
+                  position: absolute !important;
+                  top: 0 !important;
+                  left: 0 !important;
+                  width: 100% !important;
+                  height: 100% !important;
+                  max-width: none !important;
+                  object-fit: cover !important;
+                  display: block !important;
+                "
+                alt="Banner Slider" />
+            </div>
+          </div>
+          <button class="arrow prev" id="prev">‹</button>
+          <button class="arrow next" id="next">›</button>
+          <div class="dots" id="dots"></div>
+        </div>
+
+        <h3 class="sec-title" id="games">
+          <span>🔥</span> games <em id="catTitle">Terlaris</em>
+        </h3>
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="empty" hidden>games tidak ditemukan.</p>
+
+        <section class="about">
+          <h3>Kenapa Main di DRAGON 977</h3>
+          <div class="feats">
+            <div>
+              <b>✅ 100% Cuan</b>
+              <p>Semua games Pasti Cuan.</p>
+            </div>
+            <div>
+              <b>⚡ Deposit/Pembayaran Cepat</b>
+              <p>Diproses di hari yang sama.</p>
+            </div>
+            <div>
+              <b>🔁 Cashback Terjamin</b>
+              <p>Di jamin Cashback</p>
+            </div>
+            <div>
+              <b>💳 Banyak Metode Bayar</b>
+              <p>Bank lokal, e-wallet, dan QRIS.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <aside class="side">
+        <div class="box">
+          <h4>Masuk Akun</h4>
+          <input type="text" placeholder="Username / Email" />
+          <input type="password" placeholder="Password" />
+          <label class="chk"><input type="checkbox" /> Ingat saya</label>
+          <button class="btn gold full" data-open="login">Masuk</button>
+          <button class="btn outline full" data-open="register">
+            Daftar Sekarang
+          </button>
+        </div>
+        <div class="box">
+          <h4>Hubungi Kami</h4>
+          <a
+            class="btn wa full"
+            href="https://wa.me/"
+            target="_blank"
+            rel="noopener"
+            >💬 WhatsApp Official</a
+          >
+          <p class="muted">Layanan 24 jam, siap membantu pesananmu.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="pay">
+          <div>
+            <h5>Bank Lokal</h5>
+            <span>BCA</span><span>Mandiri</span><span>BNI</span><span>BRI</span
+            ><span>BSI</span><span>Jago</span>
+          </div>
+          <div>
+            <h5>E-Money</h5>
+            <span>DANA</span><span>OVO</span><span>GoPay</span
+            ><span>LinkAja</span><span>QRIS</span>
+          </div>
+        </div>
+        <p class="links">
+          Tentang Kami | Bantuan | Syarat & Ketentuan | Kebijakan Privasi |
+          Hubungi Kami
+        </p>
+        <p class="copy">© 2026 LANGKAH.ID. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <div class="bottom-bar">
+      <a href="#">🏠<span>Home</span></a>
+      <a href="#games">👟<span>games</span></a>
+      <a href="#" id="cartBtn2">🛒<span>Keranjang</span></a>
+      <a href="#" data-open="login">👤<span>Akun</span></a>
+    </div>
+
+    <!-- Cart drawer -->
+    <div class="overlay" id="overlay"></div>
+    <aside class="drawer" id="drawer">
+      <div class="drawer-head">
+        <h4>Keranjang Belanja</h4>
+        <button id="closeCart">✕</button>
+      </div>
+      <div class="drawer-body" id="cartItems"></div>
+      <div class="drawer-foot">
+        <div class="total"><span>Total</span><b id="cartTotal">Rp0</b></div>
+        <button class="btn gold full" id="checkout">Checkout</button>
+      </div>
+    </aside>
+
+    <!-- Auth modal -->
+    <div class="modal" id="modal">
+      <div class="modal-box">
+        <button class="close" id="closeModal">✕</button>
+        <div class="tabs">
+          <button data-tab="login" class="on">Masuk</button
+          ><button data-tab="register">Daftar</button>
+        </div>
+        <form id="authForm">
+          <input type="text" id="fName" placeholder="Nama lengkap" hidden />
+          <input type="email" placeholder="Email" required />
+          <input
+            type="password"
+            placeholder="Password"
+            required
+            minlength="6" />
+          <button class="btn gold full" id="authSubmit">Masuk</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
