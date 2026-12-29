@@ -4,204 +4,340 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Dragon 977</title>
+    <meta name="description" content="Super Cuan Hanya DI DRAGON 977" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap"
+      rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="topbar">
-      <span
-        >Super Cuan Hanya DI DRAGON 977 &nbsp;|&nbsp; 🕒 Layanan pelanggan 24
-        jam</span
-      >
-    </div>
-
-    <header class="header">
-      <div class="container header-in">
-        <a href="#" class="logo">DRAGON<span> 977</span></a>
-        <form class="search" id="searchForm">
-          <input
-            type="text"
-            id="searchInput"
-            placeholder="Cari Game Favoritmu..." />
-          <button type="submit">Cari</button>
-        </form>
-        <div class="actions">
-          <button class="btn ghost" data-open="login">Masuk</button>
-          <button class="btn gold" data-open="register">Daftar</button>
-          <button class="cart-btn" id="cartBtn" aria-label="Keranjang">
-            🛒<b id="cartCount">0</b>
-          </button>
-        </div>
-      </div>
-      <nav class="nav">
-        <div class="container nav-in" id="navCats"></div>
-      </nav>
-    </header>
-
-    <div class="marquee">
-      <p>
-        📢 WHEELS OF CUAN 500.000 &nbsp;•&nbsp; Pembayaran via QRIS, DANA, OVO,
-        GoPay &nbsp;•&nbsp; PEDE AJA GAS, BONUS 5% &nbsp;•&nbsp; Promo Akhir
-        Tahun: diskon hingga 2% ALL GAMES
-      </p>
-    </div>
-
-    <main class="container layout">
-      <section class="main-col">
-        <div class="slider" id="slider">
-          <div class="slides" id="slides">
-            <div
-              class="slide s1"
-              style="
-                position: relative;
-                padding: 0 !important;
-                overflow: hidden;
-              ">
-              <img
-                src="https://dsuown9evwz4y.cloudfront.net/Images/banners/home/DesktopID-3044-20261026193827.png"
-                style="
-                  position: absolute !important;
-                  top: 0 !important;
-                  left: 0 !important;
-                  width: 100% !important;
-                  height: 100% !important;
-                  max-width: none !important;
-                  object-fit: cover !important;
-                  display: block !important;
-                "
-                alt="Banner Slider" />
-            </div>
-
-            <div
-              class="slide s2"
-              style="
-                position: relative;
-                padding: 0 !important;
-                overflow: hidden;
-              ">
-              <img
-                src="https://christinhussong.de/slot88.jpg"
-                style="
-                  position: absolute !important;
-                  top: 0 !important;
-                  left: 0 !important;
-                  width: 100% !important;
-                  height: 100% !important;
-                  max-width: none !important;
-                  object-fit: cover !important;
-                  display: block !important;
-                "
-                alt="Banner Slider" />
-            </div>
-
-            <div
-              class="slide s3"
-              style="
-                position: relative;
-                padding: 0 !important;
-                overflow: hidden;
-              ">
-              <img
-                src="https://www.yourcushion.es/slot88.jpg"
-                style="
-                  position: absolute !important;
-                  top: 0 !important;
-                  left: 0 !important;
-                  width: 100% !important;
-                  height: 100% !important;
-                  max-width: none !important;
-                  object-fit: cover !important;
-                  display: block !important;
-                "
-                alt="Banner Slider" />
-            </div>
-          </div>
-          <button class="arrow prev" id="prev">‹</button>
-          <button class="arrow next" id="next">›</button>
-          <div class="dots" id="dots"></div>
-        </div>
-
-        <h3 class="sec-title" id="games">
-          <span>🔥</span> games <em id="catTitle">Terlaris</em>
-        </h3>
-        <div class="grid" id="grid"></div>
-        <p class="empty" id="empty" hidden>games tidak ditemukan.</p>
-
-        <section class="about">
-          <h3>Kenapa Main di DRAGON 977</h3>
-          <div class="feats">
-            <div>
-              <b>✅ 100% Cuan</b>
-              <p>Semua games Pasti Cuan.</p>
-            </div>
-            <div>
-              <b>⚡ Deposit/Pembayaran Cepat</b>
-              <p>Diproses di hari yang sama.</p>
-            </div>
-            <div>
-              <b>🔁 Cashback Terjamin</b>
-              <p>Di jamin Cashback</p>
-            </div>
-            <div>
-              <b>💳 Banyak Metode Bayar</b>
-              <p>Bank lokal, e-wallet, dan QRIS.</p>
-            </div>
-          </div>
-        </section>
-      </section>
-
-      <aside class="side">
-        <div class="box">
-          <h4>Masuk Akun</h4>
-          <input type="text" placeholder="Username / Email" />
-          <input type="password" placeholder="Password" />
-          <label class="chk"><input type="checkbox" /> Ingat saya</label>
-          <button class="btn gold full" data-open="login">Masuk</button>
-          <button class="btn outline full" data-open="register">
-            Daftar Sekarang
-          </button>
-        </div>
-        <div class="box">
-          <h4>Hubungi Kami</h4>
+    <!-- SIDENAV (desktop) -->
+    <div id="mySidenav" class="desktop-only">
+      <div id="nav">
+        <div class="side-tab">💬<span>HUBUNGI KAMI</span></div>
+        <div class="side-box">
+          <div class="side-title">MEMBER SERVICE</div>
           <a
-            class="btn wa full"
             href="https://wa.me/"
             target="_blank"
             rel="noopener"
-            >💬 WhatsApp Official</a
+            class="side-link"
+            >💚 <span>WA OFFICIAL DRAGON977</span></a
           >
-          <p class="muted">Layanan 24 jam, siap membantu pesananmu.</p>
+          <button class="side-daftar" data-open="register">
+            DAFTAR SEKARANG
+          </button>
         </div>
-      </aside>
-    </main>
+      </div>
+    </div>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="pay">
+    <!-- DESKTOP HEADER -->
+    <div class="desktop-only">
+      <div class="section desktop-topbar">
+        <div></div>
+        <form class="login-form" id="desktopLogin" autocomplete="off">
+          <span id="msgbox"></span>
+          <input
+            type="text"
+            class="login-field"
+            placeholder="Nama Akun"
+            aria-label="Username" />
+          <input
+            type="password"
+            class="login-field"
+            placeholder="Kata Sandi"
+            aria-label="Password" />
+          <button type="submit" class="btn btn-masuk">Masuk</button>
+          <button type="button" class="btn btn-daftar" data-open="register">
+            Daftar
+          </button>
+          <button
+            type="button"
+            class="cart-btn"
+            data-cart
+            aria-label="Keranjang">
+            🛒<b class="cart-count">0</b>
+          </button>
+        </form>
+      </div>
+      <div class="topbar-line"></div>
+      <nav class="section desktop-mainnav">
+        <a class="navbar-brand" href="#" data-nav="all"
+          ><span class="logo">DRAGON<em>977</em></span></a
+        >
+        <div class="nav-scroll" id="desktopNav"></div>
+        <button class="nav-arrow nav-arrow-l" id="navL">‹</button>
+        <button class="nav-arrow nav-arrow-r" id="navR">›</button>
+      </nav>
+    </div>
+
+    <!-- MOBILE HEADER -->
+    <nav class="mobile-nav mobile-only">
+      <a class="navbar-brand" href="#" data-nav="all"
+        ><span class="logo">DRAGON<em>977</em></span></a
+      >
+      <div class="mobile-nav-actions">
+        <button class="cart-btn" data-cart aria-label="Keranjang">
+          🛒<b class="cart-count">0</b>
+        </button>
+        <a
+          href="https://wa.me/"
+          target="_blank"
+          rel="noopener"
+          aria-label="Kontak"
+          >📞</a
+        >
+      </div>
+    </nav>
+
+    <!-- BANNER -->
+    <div class="carousel" id="banner">
+      <div class="carousel-inner" id="bannerInner">
+        <div class="carousel-item b1">
           <div>
-            <h5>Bank Lokal</h5>
-            <span>BCA</span><span>Mandiri</span><span>BNI</span><span>BRI</span
-            ><span>BSI</span><span>Jago</span>
-          </div>
-          <div>
-            <h5>E-Money</h5>
-            <span>DANA</span><span>OVO</span><span>GoPay</span
-            ><span>LinkAja</span><span>QRIS</span>
+            <small>NEW ARRIVAL</small>
+            <h2>Sneakers Series 2026</h2>
+            <p>Nyaman dipakai seharian, tampil beda.</p>
           </div>
         </div>
-        <p class="links">
-          Tentang Kami | Bantuan | Syarat & Ketentuan | Kebijakan Privasi |
-          Hubungi Kami
-        </p>
-        <p class="copy">© 2026 LANGKAH.ID. All Rights Reserved.</p>
+        <div class="carousel-item b2">
+          <div>
+            <small>FLASH SALE</small>
+            <h2>Diskon Hingga 40%</h2>
+            <p>Stok terbatas, jangan sampai kehabisan.</p>
+          </div>
+        </div>
+        <div class="carousel-item b3">
+          <div>
+            <small>DEPOSIT</small>
+            <h2>Bayar Pakai QRIS</h2>
+            <p>Semua e-wallet &amp; bank lokal didukung.</p>
+          </div>
+        </div>
+        <div class="carousel-item b4">
+          <div>
+            <small>GRATIS ONGKIR</small>
+            <h2>Min. Belanja Rp500.000</h2>
+            <p>Berlaku seluruh Indonesia.</p>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-indicators" id="bannerDots"></div>
+    </div>
+
+    <!-- MARQUEE -->
+    <div class="section marquee-bar">
+      <div class="marquee-date"><span id="datetime"></span> 🔊</div>
+      <div class="marquee-text">
+        <div class="marquee-runner">
+          <span
+            >PROMO AKHIR TAHUN: DISKON HINGGA 40% UNTUK SNEAKERS PILIHAN •
+            GARANSI 100% ORIGINAL • PEMBAYARAN VIA QRIS, DANA, OVO, GOPAY</span
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- MOBILE LOBBY MENU -->
+    <div class="mobile-only lobby-wrap">
+      <div class="lobby-menu-row" id="lobbyMenu"></div>
+    </div>
+
+    <!-- MOBILE LOGIN -->
+    <div id="mobilelogin" class="mobile-only">
+      <form class="mobile-login-form" id="mLogin" autocomplete="off">
+        <input type="text" placeholder="Username" />
+        <input type="password" placeholder="Password" />
+        <label class="remember"><input type="checkbox" /> Remember Me</label>
+        <button type="submit" class="btn btn-masuk w100">Masuk</button>
+        <button type="button" class="btn btn-daftar w100" data-open="register">
+          Daftar Sekarang
+        </button>
+        <button
+          type="button"
+          class="btn btn-tele w100"
+          onclick="window.open('https://t.me/','_blank')">
+          ✈️ Belanja di Telegram
+        </button>
+      </form>
+    </div>
+
+    <!-- CONTENT -->
+    <div id="content" class="section">
+      <div id="homeView">
+        <div class="home-section">
+          <div class="section-title">🔥 Produk Terlaris</div>
+          <div class="scroll-outer">
+            <div class="scroll-wrap" id="rowHot"></div>
+            <button class="scroll-btn l">‹</button
+            ><button class="scroll-btn r">›</button>
+          </div>
+        </div>
+
+        <div class="home-section">
+          <div class="section-title">👟 Sneakers Pilihan</div>
+          <div class="scroll-outer">
+            <div class="scroll-wrap" id="rowSneakers"></div>
+            <button class="scroll-btn l">‹</button
+            ><button class="scroll-btn r">›</button>
+          </div>
+        </div>
+
+        <div class="home-section" id="flash">
+          <div class="section-title">⚡ Flash Sale</div>
+          <div class="match-slider">
+            <div class="slider-track" id="flashTrack"></div>
+            <button class="slider-arrow prev" id="fPrev">‹</button>
+            <button class="slider-arrow next" id="fNext">›</button>
+            <div class="slider-dots" id="fDots"></div>
+          </div>
+        </div>
+
+        <div class="home-section" id="voucher">
+          <div class="section-title">🎟️ Voucher Diskon</div>
+          <div class="voucher-row" id="voucherRow"></div>
+        </div>
+      </div>
+
+      <div id="catView" hidden>
+        <div class="home-section">
+          <div class="section-title">👟 <span id="catName">Semua</span></div>
+          <div class="grid" id="catGrid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TRANSAKSI -->
+    <div class="section transaksi-section desktop-pay">
+      <div class="transaksi-group">
+        <div class="transaksi-wrapper">
+          <div class="transaksi-name">Bank Lokal</div>
+          <div class="transaksi-list" id="payBank"></div>
+        </div>
+        <div class="transaksi-wrapper">
+          <div class="transaksi-name">E Money &amp; Pulsa</div>
+          <div class="transaksi-list" id="payEmoney"></div>
+        </div>
+        <div class="transaksi-wrapper">
+          <div class="transaksi-name">Ekspedisi</div>
+          <div class="transaksi-list" id="payShip"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="section">
+        <div class="footer-nav">
+          <a href="#" data-cms="Tentang Kami">TENTANG KAMI</a><span>|</span>
+          <a href="#" data-cms="Bantuan">BANTUAN</a><span>|</span>
+          <a href="#" data-cms="Peraturan">PERATURAN</a><span>|</span>
+          <a href="#" data-cms="Informasi Bank">INFORMASI BANK</a
+          ><span>|</span> <a href="#" data-cms="Hubungi Kami">HUBUNGI KAMI</a
+          ><span>|</span>
+          <a href="#" data-cms="Kebijakan Privasi">KEBIJAKAN PRIVASI</a
+          ><span>|</span>
+          <a href="#" data-cms="Persetujuan Cookies">PERSETUJUAN COOKIES</a>
+        </div>
+
+        <div class="trust">
+          <div>✅ 100% Original</div>
+          <div>🔁 Tukar Ukuran 7 Hari</div>
+          <div>🚚 Kirim ke Seluruh Indonesia</div>
+          <div>🔒 Pembayaran Aman</div>
+        </div>
+
+        <div class="brands">
+          <span>DRAGON</span><span>Basic Co</span><span>Gentry</span
+          ><span>Trekker</span><span>Urbana</span><span>Velocity</span>
+        </div>
+
+        <div class="footer-meta">
+          <h1>DRAGON977 : Toko Sepatu Online Original, Harga Terbaik</h1>
+          <p>
+            <strong>DRAGON977</strong> adalah toko sepatu online yang
+            mengutamakan kemudahan belanja, tampilan website responsif, dan
+            layanan pelanggan yang cepat tanggap. Temukan sneakers, sepatu lari,
+            casual, formal, hingga sandal dengan harga bersaing.
+          </p>
+          <h2>Ringkasan Informasi DRAGON977</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Informasi</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Nama Toko</td>
+                <td>DRAGON977</td>
+              </tr>
+              <tr>
+                <td>Kategori</td>
+                <td>Sneakers, Running, Casual, Formal, Sandal</td>
+              </tr>
+              <tr>
+                <td>Akses</td>
+                <td>Smartphone, Tablet, dan Desktop</td>
+              </tr>
+              <tr>
+                <td>Pembayaran</td>
+                <td>Bank Lokal, E-Money, QRIS</td>
+              </tr>
+              <tr>
+                <td>Pengiriman</td>
+                <td>JNE, J&amp;T, SiCepat, AnterAja</td>
+              </tr>
+            </tbody>
+          </table>
+          <h2>FAQ DRAGON977</h2>
+          <h3>Apakah semua produk original?</h3>
+          <p>
+            Ya, seluruh produk dijamin 100% original dan bergaransi keaslian.
+          </p>
+          <h3>Bagaimana jika salah ukuran?</h3>
+          <p>
+            Anda dapat menukar ukuran maksimal 7 hari setelah barang diterima,
+            selama kondisi barang masih baru.
+          </p>
+          <h3>Metode pembayaran apa saja yang tersedia?</h3>
+          <p>
+            Transfer bank lokal, e-wallet (DANA, OVO, GoPay, LinkAja), dan QRIS.
+          </p>
+        </div>
+
+        <div class="footer-group">
+          <div>© 2026 Copyright DRAGON977. All Rights Reserved.</div>
+        </div>
       </div>
     </footer>
 
-    <div class="bottom-bar">
-      <a href="#">🏠<span>Home</span></a>
-      <a href="#games">👟<span>games</span></a>
-      <a href="#" id="cartBtn2">🛒<span>Keranjang</span></a>
-      <a href="#" data-open="login">👤<span>Akun</span></a>
-    </div>
+    <!-- BOTTOM NAV (mobile) -->
+    <nav class="bottom-nav mobile-only">
+      <a href="#" data-nav="all"><i>🏠</i><small>Home</small></a>
+      <a href="#flash" data-scroll><i>🎁</i><small>Promosi</small></a>
+      <a href="#voucher" data-scroll><i>📅</i><small>Event</small></a>
+      <div class="chat-dial-wrap">
+        <a href="#" id="chatToggle"><i>💬</i><small>Chat</small></a>
+        <div class="chat-dial-list" id="chatDial">
+          <a
+            href="https://wa.me/"
+            target="_blank"
+            rel="noopener"
+            title="WhatsApp"
+            >💚</a
+          >
+          <a href="#" id="livechatBtn" title="Livechat">🎧</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Floating livechat (desktop) -->
+    <button class="cs-toggle desktop-only" id="csToggle" aria-label="Buka chat">
+      💬
+    </button>
 
     <!-- Cart drawer -->
     <div class="overlay" id="overlay"></div>
@@ -213,7 +349,7 @@
       <div class="drawer-body" id="cartItems"></div>
       <div class="drawer-foot">
         <div class="total"><span>Total</span><b id="cartTotal">Rp0</b></div>
-        <button class="btn gold full" id="checkout">Checkout</button>
+        <button class="btn btn-masuk w100" id="checkout">Checkout</button>
       </div>
     </aside>
 
@@ -233,7 +369,7 @@
             placeholder="Password"
             required
             minlength="6" />
-          <button class="btn gold full" id="authSubmit">Masuk</button>
+          <button class="btn btn-masuk w100" id="authSubmit">Masuk</button>
         </form>
       </div>
     </div>
